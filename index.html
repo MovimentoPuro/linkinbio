@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seu Link-in-Bio | Premium</title>
+  <meta name="description" content="Página única com seus principais links: consultoria, blog e produtos indicados." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Seu Link-in-Bio | Premium" />
+  <meta property="og:description" content="Consultoria, blog e meus produtos indicados numa página única." />
+  <meta property="og:image" content="/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root {
+      --bg: #F5F7FA;          /* cinza claro premium */
+      --fg: #0F172A;          /* quase preto, elegante */
+      --muted: #475569;       /* cinza texto secundário */
+      --card: #FFFFFF;
+      --stroke: #E5E7EB;
+      --primary: #111827;     /* botões escuros */
+      --primary-fg: #FFFFFF;
+      --ring: #94A3B8;        /* foco/acessibilidade */
+      --accent: #111827;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B1220;
+        --fg: #E5E7EB;
+        --muted: #94A3B8;
+        --card: #0F172A;
+        --stroke: #1F2937;
+        --primary: #E5E7EB;
+        --primary-fg: #0B1220;
+        --ring: #64748B;
+        --accent: #E5E7EB;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 50% -10%, #ffffff66, #0000), var(--bg);
+      color: var(--fg);
+    }
+    .container { max-width: 480px; margin: 0 auto; padding: 32px 20px 56px; }
+    .card { background: var(--card); border: 1px solid var(--stroke); border-radius: 16px; box-shadow: 0 10px 24px rgba(2,6,23,0.06); }
+    .stack { display: grid; gap: 16px; }
+    .hero { padding: 20px; display: grid; gap: 16px; justify-items: center; text-align: center; }
+    .avatar { width: 88px; height: 88px; border-radius: 50%; border: 2px solid var(--stroke); background: #fff url('avatar.png') center/cover no-repeat; }
+    h1 { font-size: 20px; line-height: 1.2; margin: 0; letter-spacing: -0.2px; }
+    .bio { color: var(--muted); font-size: 14px; max-width: 36ch; }
+    .proof { font-size: 12px; color: var(--muted); }
+
+    .buttons { display: grid; gap: 12px; }
+    .btn { display: grid; place-items: center; height: 48px; border-radius: 12px; border: 1px solid var(--stroke); text-decoration: none; font-weight: 600; letter-spacing: 0.2px; transition: transform .06s ease, background-color .2s, color .2s, border-color .2s; position: relative; }
+    .btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--primary); color: var(--primary-fg); border-color: transparent; }
+    .btn-ghost { background: transparent; color: var(--fg); }
+
+    .section { padding: 20px; }
+    .section h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.16em; color: var(--muted); margin: 0 0 8px; }
+
+    .grid { display: grid; gap: 12px; }
+    .product { border: 1px solid var(--stroke); border-radius: 14px; padding: 14px; display: grid; gap: 6px; background: linear-gradient(180deg, #fff1 0, #fff0 100%), var(--card); }
+    .product h3 { margin: 0; font-size: 15px; letter-spacing: -0.1px; }
+    .product p { margin: 0; color: var(--muted); font-size: 13px; }
+    .product a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .badge { font-size: 11px; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--stroke); color: var(--muted); }
+
+    .footer { text-align: center; color: var(--muted); font-size: 12px; padding: 16px; }
+    .skip-link { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+    .skip-link:focus { position: static; width: auto; height: auto; background: var(--primary); color: var(--primary-fg); padding: 8px 12px; border-radius: 8px; }
+  </style>
+  <!-- Analytics (opcional):
+  <script defer data-domain="seu-dominio" src="https://plausible.io/js/script.js"></script>
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <main id="conteudo" class="container stack">
+    <section class="card hero" aria-label="Cabeçalho e apresentação">
+      <div class="avatar" aria-hidden="true"></div>
+      <h1>Seu Nome</h1>
+      <p class="bio">Ajudo você a viver com mais vitalidade. Produtos, artigos e consultoria em bem-estar.</p>
+      <span class="proof">+120 clientes • Atualizado semanalmente</span>
+      <nav class="buttons" aria-label="Ações principais">
+        <!-- CTA primário: Consultoria (WhatsApp). Corrigimos o formato do link para compatibilidade -->
+        <a class="btn btn-primary" aria-label="Agendar consultoria via WhatsApp" href="https://wa.me/5511985869496?text=Ol%C3%A1%2C%20vim%20do%20Instagram%20e%20quero%20agendar%20a%20consultoria." target="_blank" rel="noopener">Agende a consultoria</a>
+        <!-- CTA secundário: Blog com UTM -->
+        <a class="btn btn-ghost" aria-label="Ler o blog" href="https://movimentopuro.com.br/wellness/?utm_source=instagram&utm_medium=bio&utm_campaign=linkinbio" target="_blank" rel="noopener">Leia o blog</a>
+      </nav>
+    </section>
+
+    <section class="card section" aria-label="Produto Top Indicado">
+      <div class="stack">
+        <div class="badge" aria-hidden="true">Top Indicado</div>
+        <div class="product">
+          <h3>Produto Destaque</h3>
+          <p>Benefício direto em 1 linha (ex.: melhora o sono / ajuda na hidratação, etc.).</p>
+          <a href="#" target="_blank" rel="nofollow noopener">Ver detalhes</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card section" aria-label="Meus Indicados">
+      <h2>Meus Indicados</h2>
+      <div class="grid" role="list">
+        <!-- Repita os itens trocando título/benefício/link (ideal: 4–10 itens) -->
+        <article class="product" role="listitem">
+          <h3>Produto 1</h3>
+          <p>1 benefício curto do produto.</p>
+          <a href="#" target="_blank" rel="nofollow noopener">Comprar</a>
+        </article>
+        <article class="product" role="listitem">
+          <h3>Produto 2</h3>
+          <p>1 benefício curto do produto.</p>
+          <a href="#" target="_blank" rel="nofollow noopener">Comprar</a>
+        </article>
+        <article class="product" role="listitem">
+          <h3>Produto 3</h3>
+          <p>1 benefício curto do produto.</p>
+          <a href="#" target="_blank" rel="nofollow noopener">Comprar</a>
+        </article>
+        <article class="product" role="listitem">
+          <h3>Produto 4</h3>
+          <p>1 benefício curto do produto.</p>
+          <a href="#" target="_blank" rel="nofollow noopener">Comprar</a>
+        </article>
+        <article class="product" role="listitem">
+          <h3>Produto 5</h3>
+          <p>1 benefício curto do produto.</p>
+          <a href="#" target="_blank" rel="nofollow noopener">Comprar</a>
+        </article>
+        <article class="product" role="listitem">
+          <h3>Produto 6</h3>
+          <p>1 benefício curto do produto.</p>
+          <a href="#" target="_blank" rel="nofollow noopener">Comprar</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="footer">© <span id="ano"></span> • Link-in-Bio Premium. Acessível, rápido e sem rastreio invasivo.</p>
+  </main>
+  <script>
+    // Atualiza ano
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
